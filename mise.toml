@@ -22,3 +22,8 @@ editorconfig-checker = "4.0.2"
 "npm:jscpd" = "5.4.2"
 "github:Goldziher/uncomment" = "3.10.3"
 # <<< template:base
+
+# >>> template:java-gradle
+# Inside [tools], after the base block.
+java = "temurin-25.0.5.1+2.0.LTS"
+# <<< template:java-gradle
